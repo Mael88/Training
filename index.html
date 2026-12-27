@@ -12,7 +12,7 @@
 // this file is regenerated, instead of showing a stale cached WebClip snapshot.
 // BUILD_VERSION is bumped by Claude every time this file is regenerated.
 (function () {
-  var BUILD_VERSION = 'v2026-12-20-1';
+  var BUILD_VERSION = 'v2026-12-27-1';
   try {
     var stored = localStorage.getItem('hub-build-version');
     if (stored !== BUILD_VERSION) {
@@ -105,7 +105,7 @@
   [data-prog].is-current { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
   [data-prog].is-current .prog-dot { background: var(--accent); border-color: var(--accent); color: #111; }
   .prog-hint { font-size: 12px; color: var(--text-tertiary); margin-bottom: var(--space-sm); line-height: 1.45; }
-  .week-strip { display: grid; grid-template-columns: repeat(7, 1fr); gap: var(--space-xs); }
+  .week-strip { display: grid; grid-template-columns: repeat(8, 1fr); gap: var(--space-xs); }
   .week-strip [data-prog] { background: var(--surface); border: 1px solid var(--border); border-radius: var(--space-sm); padding: var(--space-sm) 2px; text-align: center; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .week-strip [data-prog] .wk-n { font-size: 15px; font-weight: 700; line-height: 1.1; color: var(--text-secondary); }
   .week-strip [data-prog] .wk-p { font-size: 9px; font-weight: 600; line-height: 1.25; letter-spacing: 0.02em; color: var(--text-tertiary); margin-top: 2px; }
@@ -135,6 +135,7 @@
     <div data-prog="w4"><div class="wk-n">4</div><div class="wk-p">Intens</div></div>
     <div data-prog="w5"><div class="wk-n">5</div><div class="wk-p">Intens</div></div>
     <div data-prog="w6"><div class="wk-n">6</div><div class="wk-p">Taper</div></div>
+    <div data-prog="deload"><div class="wk-n">D</div><div class="wk-p">Deload</div></div>
   </div>
 
   <div class="status-card">
